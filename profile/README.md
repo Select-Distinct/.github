@@ -13,6 +13,7 @@ We specialize in bridging the gap between raw data and actionable business strat
 
 | Repository | Focus | Best For... |
 | :--- | :--- | :--- |
+| [SQL-Snippets](https://github.com/Select-Distinct/SQL-Snippets) | SQL Snippets | SQL Platform Agnostic Code |
 | [bigquery-utils](https://github.com/Select-Distinct/bigquery-utils) | SQL Snippets | Deduplication, Window Functions, & Performance. |
 | [pbi-templates](https://github.com/Select-Distinct/pbi-templates) | Power BI Files | Finance teams & Small Business reporting. |
 | [dax-library](https://github.com/Select-Distinct/dax-library) | DAX Formulas | Complex time-intelligence & business logic. |
